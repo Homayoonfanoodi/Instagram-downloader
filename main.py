@@ -1,13 +1,12 @@
 """
 Instagram Profile Picture Downloader
-Author: Your Name
+Author: Homayoon Fanoodi
 Description: Tkinter app to download Instagram profile pictures
 """
 
 from tkinter import *
 from tkinter import ttk
 from utils import valid_instagram_username, download_profile_pic, SAVE_FOLDER
-import os
 
 # -------------------- Configuration --------------------
 BG_COLOR = "#f0f0f5"
